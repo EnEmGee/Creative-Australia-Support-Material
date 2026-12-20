@@ -7,11 +7,9 @@ A static website for the Creative Australia application's support material, read
 | work.html | Artistic support material | Up to 3 links. 10 pages, or 10 images, or 10 minutes |
 | bio.html | Bios & CV | 2 A4 pages total |
 | letters.html | Letters of support | 5 letters, 1 A4 page each |
-| confirmation.html | Letters of confirmation | Single link, 4 A4 pages total |
 
 ## Fill it in
 - Replace everything shown in a dashed orange box (class `placeholder`).
-- Put signed letters in `letters/` (letter-1.pdf ... letter-5.pdf, confirmation-1.pdf ...).
 - Put images in `images/` if you use them.
 - Check page counts with Print Preview (Ctrl/Cmd+P). Pages print to A4 without the menus.
 
