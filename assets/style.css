@@ -5,7 +5,7 @@ body{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--ink);backg
 a{color:var(--head)}
 header.site{background:var(--deep);color:#fff;padding:1.2rem 1.5rem;border-bottom:1px solid var(--line)}
 header.site a{color:#fff;text-decoration:none;display:flex;align-items:center;gap:1rem}
-header.site .logo{height:4.5rem;width:4.5rem;display:block;filter:brightness(2.2) saturate(1.3) drop-shadow(0 0 6px rgba(70,120,255,.55))}
+header.site .logo{height:4.5rem;width:4.5rem;display:block;filter:drop-shadow(0 0 5px rgba(210,225,255,.45))}
 header.site .title{font-size:1.3rem;letter-spacing:.02em}
 header.site .sub{font-size:.9rem;color:var(--muted)}
 nav{background:#15181b;padding:.4rem 1.5rem;display:flex;flex-wrap:wrap;gap:1.2rem;font-family:system-ui,sans-serif;font-size:.9rem;border-bottom:1px solid var(--line)}
